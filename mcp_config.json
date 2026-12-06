@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "antipilot-pc": {
+      "command": "AntiPilot.exe",
+      "args": [
+        "--mcp"
+      ]
+    }
+  }
+}

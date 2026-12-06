@@ -1,0 +1,17 @@
+﻿{
+    "name":  "antipilot",
+    "displayName":  "AntiPilot PC Control",
+    "version":  "1.1.0",
+    "author":  {
+                   "name":  "Realm"
+               },
+    "homepage":  "https://github.com/Realm-OS-Official/AntiPilot",
+    "repository":  "https://github.com/Realm-OS-Official/AntiPilot-Plugin",
+    "description":  "Windows desktop \u0026 Zen/Firefox browser mouse, keyboard, window, and screenshot control for Antigravity, by Realm.",
+    "logo":  "assets/logo.svg",
+    "suggestedPrompts":  [
+                             "Take a screenshot of my desktop and tell me what windows are open",
+                             "Open Notepad, type a quick checklist, and save it",
+                             "Help me navigate and click through an app on my screen"
+                         ]
+}
