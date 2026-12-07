@@ -19,6 +19,10 @@ By **Realm** — Companion Antigravity plugin for **[AntiPilot](https://github.c
 - **`rules/AGENTS.md`** — Always-on rule so Antigravity remembers desktop control across all chats
 - **`assets/logo.svg`** — Plugin icon
 
+## Community
+
+Join the **[AntiPilot Discord](https://discord.gg/Mq52d89nu9)** for setup help, demos, and release updates.
+
 ## License & Disclaimer
 
 Licensed under the [MIT License](LICENSE). Independent project by **Realm**—not affiliated with, endorsed by, or sponsored by Google.
