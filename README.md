@@ -18,3 +18,7 @@ By **Realm** — Companion Antigravity plugin for **[AntiPilot](https://github.c
 - **`skills/pc-control/SKILL.md`** — Adds the `/pc-control` slash command and workflow
 - **`rules/AGENTS.md`** — Always-on rule so Antigravity remembers desktop control across all chats
 - **`assets/logo.svg`** — Plugin icon
+
+## License & Disclaimer
+
+Licensed under the [MIT License](LICENSE). Independent project by **Realm**—not affiliated with, endorsed by, or sponsored by Google.
